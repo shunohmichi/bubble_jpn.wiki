@@ -1,6 +1,6 @@
 The Bubble Fundamentals
 
-## ■バブルの基礎
+# ■バブルの基礎
 この章では、Bubbleの概要を説明し、ツールを学習する際の主要な概念を定義します。
 
 What is Bubble?
